@@ -1,15 +1,15 @@
 [submodule "mage"]
 	path = mage
-	url = git@github.com:easonycliu/MPSCSpecExecMAGE.git
+	url = git@github.com:mpc-systems/OspreyMAGE.git
 [submodule "oblivious-SEAL"]
 	path = oblivious-SEAL
-	url = git@github.com:easonycliu/MPSCSpecExecSEAL.git
+	url = git@github.com:mpc-systems/OspreySEAL.git
 [submodule "osprey"]
 	path = osprey
-	url = git@github.com:easonycliu/MPSCSpecExecOsprey.git
+	url = git@github.com:mpc-systems/Osprey.git
 [submodule "linux"]
 	path = linux
-	url = git@github.com:easonycliu/MPSCSpecExecLinux.git
+	url = git@github.com:mpc-systems/OspreyLinux.git
 [submodule "emp-tool"]
 	path = emp-tool
-	url = git@github.com:easonycliu/MPSCSpecExecEMPTool.git
+	url = git@github.com:mpc-systems/OspreyEMPTool.git
