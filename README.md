@@ -2,6 +2,21 @@
 
 **Osprey** stands for **O**blivious **S**peculation for **PR**ogramming m**E**mor**Y**.
 
+The repo contains a proof of concept implementation of [our paper](). Please cite the conference version.
+
+```
+@inproceedings{osdi26osprey,
+  author       = {Yicheng Liu and
+                  Alice Yeh and
+                  Harry Xu and
+                  Reluca Ada Popa and
+                  Sam Kumar},
+  title        = {{Osprey: Transparent and Efficient Virtual Memory for Secure Computation}},
+  booktitle    = {20th USENIX Symposium on Operating Systems Design and Implementation},
+  year         = {JULY 13–15, 2026},
+}
+```
+
 It is a memory-management runtime for *memory-oblivious* workloads — programs (typically secure-computation engines such as garbled circuits, secret sharing, and homomorphic encryption) whose memory access pattern must not depend on private inputs.
 Such workloads frequently exceed available DRAM, and naïvely paging them to disk is both slow and leaks information through the page-fault sequence.
 Osprey solves this by running the target program **twice**:
